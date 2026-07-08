@@ -85,7 +85,7 @@ Free apps (~93%) heavily outnumber Paid apps (~7%).
 
 ```
 .
-├── eda_script.py
+├── google-play-store.py
 ├── googleplaystore.csv
 ├── README.md
 └── images/
